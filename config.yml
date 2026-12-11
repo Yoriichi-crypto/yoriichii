@@ -1,0 +1,29 @@
+# NewbieProtection Configuration
+# All times are in minutes
+
+# Protection duration in minutes (default: 120 = 2 hours)
+protection-duration-minutes: 120
+
+# Message settings
+messages:
+  # Message when player joins with protection active
+  protection-active: "&aYou have newbie protection for %time%! You cannot attack or be attacked by players."
+  # Message when protection expires
+  protection-expired: "&cYour newbie protection has expired. You can now PvP!"
+  # Message when protected player tries to attack
+  cannot-attack: "&cYou cannot attack players while under newbie protection!"
+  # Message when someone tries to attack protected player
+  cannot-be-attacked: "&cYou cannot attack %player% - they have newbie protection!"
+  # Status command output
+  status-active: "&aNewbie Protection: &eActive &7(%time% remaining)"
+  status-expired: "&cNewbie Protection: &eExpired"
+  # Admin commands
+  config-reloaded: "&aNewbieProtection config reloaded!"
+  time-set: "&aNewbie protection duration set to %time% minutes."
+  no-permission: "&cYou don't have permission to use this command!"
+
+# Whether to show protection status on join
+show-status-on-join: true
+
+# Worlds where protection is disabled (empty = all worlds protected)
+disabled-worlds: []

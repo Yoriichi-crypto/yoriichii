@@ -1,0 +1,25 @@
+name: NewbieProtection
+version: 1.0.0
+main: com.newbieprotection.NewbieProtection
+api-version: 1.21
+author: YourName
+description: New player PvP protection plugin for Paper 1.21.4
+commands:
+  newbieprotection:
+    description: Main command for NewbieProtection
+    usage: /newbieprotection <reload|status|settime|check>
+    aliases: [np, newbie]
+  newbie:
+    description: Check your newbie protection status
+    usage: /newbie
+    aliases: [newbiestatus]
+permissions:
+  newbieprotection.admin:
+    description: Allows reloading config, changing protection time
+    default: op
+  newbieprotection.check:
+    description: Allows checking own protection status
+    default: true
+  newbieprotection.bypass:
+    description: Allows bypassing newbie protection (can attack/be attacked during protection)
+    default: op
